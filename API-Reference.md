@@ -1,5 +1,7 @@
 # API reference
 
+> **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
+
 The running merged contract is exposed at `/api/openapi.json` and the interactive documentation at `/api/docs`. v0.2.0 records 190 published operations (172 native + 17 workbench + 1 IK inspection). Additional utility routes are outside that published count. Native target schemas and aggregate definitions are in `docs/technical-reference/`.
 
 Demo API requests use `Authorization: Bearer <configured demo token>`. They are not production identity assertions. Native API prefix: `/api/v1`. Workbench prefix: `/api/workbench/v1`.

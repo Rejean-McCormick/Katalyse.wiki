@@ -1,5 +1,7 @@
 # Implementation status — v0.2.0
 
+> **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
+
 ## Delivered
 
 The native v0.1 domain kernel and 172 documented operations are retained. The supplemental API adds 17 typed workbench operations and one read-only IK inspection operation. The 34 native aggregates remain schema-driven. This is not a claim that every aggregate has a complete specialized workflow.

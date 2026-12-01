@@ -1,5 +1,7 @@
 # Katalyse
 
+> **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
+
 **From distributed knowledge to collective capability.**
 
 Katalyse is Koali's specialized research, engineering and innovation workbench. It extends Keen Konnect within Konnaxion with eight integrated Studios for inquiry, design, experimentation, fabrication, analysis, validation, knowledge exploration and resource exchange.
@@ -9,7 +11,7 @@ Keen Konnect remains the foundational layer for project administration, teams, a
 ## Start here
 
 - [Getting Started](Getting-Started) — run the local workbench.
-- [Implementation Status](Implementation-Status) — what v0.2.0 actually delivers and what remains.
+- [Implementation Status](Implementation-Status) — what v0.3.0 actually delivers and what remains.
 - [Architecture](Architecture) — ownership and system boundaries.
 - [Studios](Studios) — browse the eight workspaces.
 - [Tools and Execution](Tools-and-Execution) — local tools, pipelines and persistent jobs.

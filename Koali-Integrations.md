@@ -1,5 +1,7 @@
 # Koali integrations
 
+> **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
+
 No external Koali owner is connected in v0.2.0. Fourteen exact versioned Interaction Kernel profiles and schemas are pinned for inspection, not adopted by Katalyse. No external success receipt is simulated.
 
 | Owner | Target consumer responsibility |

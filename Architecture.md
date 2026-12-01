@@ -1,5 +1,7 @@
 # Architecture
 
+> **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
+
 ## Target and implementation
 
 The target is a modular application with a unified workbench, domain services, execution workers, owner adapters and a private working area. Konnaxion retains Keen Konnect; Katalyse extends it rather than extracting it. The current implementation uses FastAPI, SQLAlchemy, SQLite (local), fixed-function Python workers, a no-build JavaScript UI and optional React/TypeScript source. PostgreSQL is the intended database profile, not a qualified runtime claim. Earlier target documents mention Django/DRF as a proposal; v0.2.0 actually uses FastAPI.

@@ -34,3 +34,5 @@
 - [Operations](Operations)
 - [Qualification](Qualification)
 - [Developer Guide](Developer-Guide)
+
+* [Knowledge Return Loop](Knowledge-Return-Loop)
