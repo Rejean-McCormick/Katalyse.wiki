@@ -1,0 +1,19 @@
+# Product and scope
+
+Katalyse connects coordinated human activity to scientific and technical production. Researchers, engineers, laboratory operators, fabricators, analysts and reviewers work in a common project context without needing to replace their specialized tools.
+
+## Target workflow
+
+Discover knowledge and capabilities → establish a project and reference stack → define methods and requirements → execute an admitted workflow → preserve results and their conditions → review or replicate independently → transfer knowledge and capability.
+
+## Product boundary
+
+Katalyse owns specialized work records and their lifecycle. Konstruct owns projects and teams; Stockage owns canonical custody; Kompendio owns reference platforms, assessments, charts, stacks and packs. Konnaxion owns the high-level human articulation surface, including communication and EkoH context. Katalyse is one application, not eight new products.
+
+Kintsugi assemblies make existing technologies and corpora usable under explicit contracts. Katalyse does not by default implement a CAD kernel, LIMS, HPC scheduler, identity provider, policy engine, universal crawler or truth oracle. It does not assume that open access implies permission to redistribute.
+
+## Success
+
+A recipient can understand the method, inspect available evidence, distinguish unavailable information, reproduce or challenge results where feasible and continue work without inappropriate terminal dependence on the originating hub. Activity counts alone do not demonstrate scientific value or durable capability.
+
+Canonical source: `docs/01_PRODUCT.md`. See [Architecture](Architecture) and [Capability Observatory](Capability-Observatory).

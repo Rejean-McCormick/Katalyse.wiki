@@ -1,0 +1,33 @@
+# Qualification and evidence
+
+## Recorded v0.2.0 development validation
+
+**39 passed in 8.87s** in the recorded build environment. This wiki generation does not rerun the tests.
+
+| Evidence | Recorded result |
+|---|---|
+| Local tool examples | 26 covered |
+| Worker | Spawned process, persisted queue and fencing exercised |
+| Local security | Scope checks and export rights exercised |
+| Notes and corpora | Revision history, local search and citations exercised |
+| Working pack | Digest verification exercised |
+| IK | Pinned profile evidence checked |
+| Default JavaScript | Syntax checked |
+| React | Build blocked by npm registry DNS |
+| PostgreSQL / Docker | Not tested |
+| Live metadata | Not tested |
+| Koali owner adoption | Not tested |
+
+Reproduce local checks from the repo root after installing dependencies:
+
+```sh
+pytest -q
+node --check frontend/app.js
+node --check frontend/workbench.js
+```
+
+## Target qualification
+
+Release qualification requires functional Studio journeys, negative authorization cases, owner contract conformance, live inter-repo effects and receipts, recovery drills, performance, browser/accessibility tests, license admission and evidence traceability. Record each check against an exact source version and runtime configuration. Passing unit tests is not production admission.
+
+Canonical requirements and cases reside under `docs/qualification/`; the recorded build evidence is `docs/implementation/validation-report.json`. See [Implementation Status](Implementation-Status).
