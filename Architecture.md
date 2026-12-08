@@ -1,5 +1,23 @@
 # Architecture
 
+## Workbench and owner-preserving return
+
+Keen Konnect remains the stable project core. Katalyse local workspaces, assemblies, studio jobs and return candidates are not a second Project authority. An owner reference and verified access are required; a deep-link parameter alone is not membership. A scope switch must clear stale permissions, subscriptions and selected work.
+
+The target captures output through Stockage with owner receipts and Kristal semantics where relevant, then publishes scoped committed facts to the project timeline. Review and release are separate. The current 0.3 return architecture must be read alongside the executable 0.2 baseline, not as proof of the target bilateral integrations. An owner outage means stale/unavailable projections and no new privileged effects; a crashed attempt needs reconciliation before repeating any external effect. See [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates).
+
+### Snapshot code landmarks (static review)
+
+- `backend/katalyse/workbench.py` — `terms`, `Workbench`
+- `backend/katalyse/workbench_api.py` — `Input`, `Subject`, `SubmitJob`, `CorpusImport`
+- `backend/katalyse/loop.py` — `check`, `hashof`, `Loop`
+- `backend/katalyse/owners.py` — `OwnerPort`, `UnqualifiedOwnerPort`, `DemoOwnerPort`
+- `backend/katalyse/jobs.py` — `environment`, `validate_result`, `run_tool`, `run_isolated`
+- `tests/test_workbench.py` — `test_specialized_tools`, `test_worker_queue`, `test_cancellation_fences_commit`, `test_corpus_notes_pack`
+- `tests/test_loop.py` — `test_recursive_return`
+
+Owner documentation: `docs/03_ARCHITECTURE.md`, `docs/operations/QUALIFIED_RUNTIME.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
 ## Target and implementation

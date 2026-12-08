@@ -1,5 +1,9 @@
 # Koali integrations
 
+## Cross-repository pin observation — V11
+
+Six Interaction Kernel schema IDs shared by the supplied DaaT and Katalyse copies are byte-identical: IK 1.1 `artifact-ref`, `envelope`, `export-manifest`, `receipt`, plus the two 2.0.0 payloads `kristal.artifact.ready` and `kristal.build.request`. All 20 matched schema files (including DaaT packaged resources and native mapping source/target copies) agree within their respective ID groups. This is a scoped pin comparison; the independent Interaction Kernel owner checkout is not supplied, and runtime receipts, authentication, delivery and business authorization are not proved by it.
+
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
 No external Koali owner is connected in v0.2.0. Fourteen exact versioned Interaction Kernel profiles and schemas are pinned for inspection, not adopted by Katalyse. No external success receipt is simulated.
@@ -26,3 +30,17 @@ Existing IK Kristal profiles refer to portable v6 surfaces and v7 design alignme
 For each binding record owner, revision/digest, authenticated caller, scope, transport, failure semantics, idempotence, reconciliation, revocation, examples and bilateral tests. Keep `PROPOSED`, `OWNER_ADOPTED`, `CONFORMANCE_PASSED` and `LIVE_QUALIFIED` distinct.
 
 See `docs/integrations/` for source-backed dossiers and `contracts/upstream/interaction-kernel/` for exact pinned evidence. No upstream contract is changed by this wiki. See [Architecture](Architecture), [Qualification](Qualification).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Source coverage, not live interoperation.
+
+### Coverage and remaining source work
+
+The supplied SMARTDUMP has 62 code snapshots. The inventory (`smartdump-inventory.json`) enumerates them; the source register (`source-register-v2.json`) identifies 58 selected files used for the expanded dossiers. These are different levels of evidence. Inventory-only entries have not been exhaustively analyzed. Direct snapshots replace older duplicate sources where available. No source hash proves an interface is shipped or qualified. No external repositories were edited.
+
+The current update prioritizes the owner boundaries that directly affect Katalyse: Konnaxion, Worlds, Kristal, Konfid, DaaT, Orgo, IK, SemantiK, diK, Ékole, UCKK assets, Koali Spaces, C0, diagnostics and Capsule. Skope/EncyK and Médiathèque custody are addressed through the DaaT source-backed boundary; deeper native contract inspection remains a separate adoption task. Kristall, kOA-Linux, Konstellation and additional candidate owners must have exact profile and owner evidence before becoming dependencies. No separate Kintsugi repository.
+
+Do not mistake the specification target for actual product availability, license verification, a complete audit of every archive, or ratified external interfaces.
+
+Source du dépôt : `docs/integrations/SOURCE_COVERAGE.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

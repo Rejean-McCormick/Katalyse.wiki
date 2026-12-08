@@ -2,7 +2,7 @@
 
 Eight integrated workspaces share one project context, native domain model, evidence conventions and workbench. They are not independently deployed products.
 
-| Studio | v0.2.0 delivered behavior |
+| Studio | v0.2.0 delivered behavior retained in v0.3.0 |
 |---|---|
 | [Research](Research-Studio) | Seeded allocation, full factorial plans, approximate sample size, BibTeX, versioned working notes |
 | [Engineering](Engineering-Studio) | Ideal beam, tolerance stack, linear solver, RC response, parametric OpenSCAD export |

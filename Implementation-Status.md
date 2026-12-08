@@ -1,4 +1,6 @@
-# Implementation status — v0.2.0
+# Implementation status — v0.3.0 (v0.2 baseline retained)
+
+> **December 7, 2026 update:** Katalyse 0.3.0 preserves the 0.2 executable baseline and adds the stable-core recursive return architecture; the target return chain must not be read as a deployed integration. See [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates). Dated evidence below retains its original scope.
 
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
@@ -31,11 +33,19 @@ NumPy, SciPy and NetworkX are used directly for real computations. The inventory
 
 The supplied IK snapshot contributes 14 exact versioned profile records and schemas, copied with hashes for read-only inspection. None admits Katalyse as source. No new profile is silently minted; no external calls are made. Konnaxion/Keen Konnect, Worlds, Stockage/Kristal, Konfid/kOA, DaaT, Orgo, Kristall, diK/SemantiK and other components remain unconnected. Existing owner-dependent transitions remain blocked. Production authentication is not implemented. Demo scope isolation is not an institutional security claim.
 
-## Validation scope
+## v0.3 native return cycle
 
-39 local pytest cases passed in the build environment, including all 26 local tools, job processing with a real spawned process, idempotency, cancellation fencing, scope checks, native subject pinning, note history, corpus search, rights denial, pack digest verification and upstream source locks. Original smoke tests are retained. The two no-build JavaScript files pass `node --check`. No end-to-end browser, real PostgreSQL, Docker or live cross-repo tests were performed. npm install failed because registry DNS was unavailable; React has not been compiled. Public metadata connectors were checked against public API documentation and the disabled-path test only.
+The November 30 architecture consumes the stable Keen Konnect core; Katalyse is an appendix, not a replacement. The local workbench adds evidence selection, deterministic draft computation, preparation, independent reviewer checks, an immutable reviewed candidate and successor intention. It does **not** dispatch to any owner or claim external acceptance. `working → prepared → reviewed` and `prepared → changes_requested → prepared` are local review states. Reviewed exports recheck evidence revision, rights and disclosure; `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false` are intentional. See [Knowledge Return Loop](Knowledge-Return-Loop).
 
-This is a substantially expanded local workbench, not the completed target described in the v2.0 specification. It must not be declared production-ready. The original target documents are retained, with additive implementation notes; proposed native workbench routes are not upstream contracts.
+## Validation scope — separate campaigns
 
+| Check | Historical v0.2 | Owner-reported v0.3 |
+|---|---|---|
+| Local pytest | 39 cases passed; 26 local tools, spawned job process, guards, notes, corpus, pack and locks | 40 tests passed with `KATALYSE_DATABASE_URL=sqlite:///:memory: python -m pytest -q --disable-warnings` |
+| JavaScript syntax | Two no-build JS files passed | `node --check frontend/loop.js` passed |
+| Browser, PostgreSQL, deployment, real owners | Not qualified | Not qualified |
+| React and scientific qualification | React not compiled (registry DNS unavailable); no scientific qualification | No React build or scientific qualification tested |
+
+The v0.3 results are those recorded in `docs/implementation/V03_RETURN_LOOP_VALIDATION.md`, not a fresh rerun. The native return-cycle implementation does not prove the broader 34-aggregate/172-operation target is fully exercised or that a Studio has a qualified specialized workflow. Keep the original target specifications distinct from local evidence.
 
 See [Qualification](Qualification) and [Architecture](Architecture).

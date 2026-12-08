@@ -15,6 +15,10 @@ Tool samples are available in [Tools and Execution](Tools-and-Execution).
 
 ---
 
+## v0.3.0: how this Studio participates in the return cycle
+
+This Studio retains its v0.2 native objects and tools. The local workbench now lets an authorized operator select evidence from existing jobs, notes, corpora and native objects, prepare an explicit reviewed return candidate, and link a successor intention. It does not dispatch the candidate or replace Keen Konnect, Stockage, Kompendio or an operational authority. A reviewed candidate remains `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false`. The return is not scientific validation. See [Knowledge Return Loop](Knowledge-Return-Loop) and [Implementation Status](Implementation-Status) for the exact local gates and reported tests.
+
 ## Complete target specification (not fully implemented)
 
 ### Purpose and scope
@@ -51,6 +55,8 @@ Review queue with subject revision, reviewer roles, conflict flag and due state.
 
 All routes are workspace-scoped. The repository files `docs/technical-reference/openapi.json` and `docs/technical-reference/domain-catalog.json` govern exact shape. All create/transition requests are authorized server-side, revision-guarded and logged; this document does not define a foreign wire protocol.
 
+**Transition rule for every object below.** Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
+
 ### `Review`
 
 Initial state: `invited`. Collection: `GET/POST /workspaces/{workspace_id}/reviews`; detail and transition endpoints use the immutable local UUID.
@@ -75,7 +81,6 @@ Initial state: `invited`. Collection: `GET/POST /workspaces/{workspace_id}/revie
 
 Allowed transitions: `accepted → submitted`, `accepted → withdrawn`, `invited → accepted`, `invited → declined`, `submitted → finalized`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `ReplicationAttempt`
 
@@ -101,7 +106,6 @@ Initial state: `planned`. Collection: `GET/POST /workspaces/{workspace_id}/repli
 
 Allowed transitions: `in_progress → reported`, `planned → in_progress`, `reported → reviewed`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `ReproducibilityManifest`
 
@@ -131,7 +135,6 @@ Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/manifes
 
 Allowed transitions: `draft → sealed`, `published → retracted`, `published → superseded`, `sealed → submitted`, `submitted → denied`, `submitted → published`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `Dispute`
 
@@ -153,7 +156,6 @@ Initial state: `open`. Collection: `GET/POST /workspaces/{workspace_id}/disputes
 
 Allowed transitions: `in_review → inconclusive`, `in_review → resolved`, `open → in_review`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### Kintsugi assembly and Koali integration
 

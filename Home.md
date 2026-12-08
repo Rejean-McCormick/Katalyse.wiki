@@ -1,5 +1,9 @@
 # Katalyse
 
+> **December 7, 2026 snapshot update.** Katalyse 0.3.0 preserves the 0.2 executable baseline and adds the stable-core recursive return architecture; the target return chain must not be read as a deployed integration.
+
+- [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates)
+
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
 **From distributed knowledge to collective capability.**
@@ -23,13 +27,13 @@ Keen Konnect remains the foundational layer for project administration, teams, a
 
 | Item | Version / status |
 |---|---|
-| Implementation | v0.2.0, specialized local development workbench |
+| Implementation | v0.3.0, local workbench + recursive return loop; v0.2.0 baseline retained |
 | Canonical target specification | v2.0, completed-system target |
 | Production readiness | Not qualified |
 | Native entities | 34 schema-driven aggregates |
-| Published API | 190 operations (172 native, 17 workbench, 1 IK inspection) |
+| Published API | 190 operations at the v0.2 baseline; v0.3 adds 8 local cycle routes (see API reference for scope) |
 | Tools | 27 registered (26 local, 1 opt-in public metadata tool) |
-| Recorded local test result | 39 passed |
+| Recorded local test result | 40 passed in v0.3 SQLite validation; 39 in v0.2 baseline |
 
 The wiki is a readable projection of the repository documentation. The repository's `docs/`, native schemas and owner-adopted contracts remain authoritative. Target capabilities are not claims of delivered functionality.
 

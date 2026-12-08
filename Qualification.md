@@ -2,6 +2,12 @@
 
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
+## Recorded v0.3.0 local validation
+
+> Source: `docs/implementation/V03_RETURN_LOOP_VALIDATION.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+`KATALYSE_DATABASE_URL=sqlite:///:memory: python -m pytest -q --disable-warnings`: 40 tests passed. `node --check frontend/loop.js`: passed. No browser rendering, PostgreSQL, external owner connectivity, React build, deployment or scientific qualification was tested. The new draft tool does not infer scientific findings.
+
 ## Recorded v0.2.0 development validation
 
 **39 passed in 8.87s** in the recorded build environment. This wiki generation does not rerun the tests.

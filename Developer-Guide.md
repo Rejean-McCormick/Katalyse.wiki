@@ -23,3 +23,17 @@ Read `AGENTS.md`, `README.md` and `IMPLEMENTATION_STATUS.md` before changing cod
 When extending a Studio, specify behavior, input/output schemas, state guards, role/scope checks, failure semantics, evidence and tests. Add tools through the Studio registry and include a bounded sample input. Update the implementation status and runtime catalog together. For UI changes keep localization and accessibility explicit; current localization is partial.
 
 The wiki is not a second normative spec. Update canonical `/docs` first, then refresh the relevant wiki pages. See [Qualification](Qualification).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Repository qualification boundary.
+
+### Qualified deployment and operational runbook
+
+The target supports composed Konnaxion/Koali Spaces, dedicated institutional Katalyse and restricted-network profiles. All preserve owner authority; a standalone process is not a substitute identity, policy or project authority. Profiles specify exact dependencies, runtime image digests, network policy and admitted capabilities; no unqualified sidecar is enabled.
+
+### Deployment design
+
+Use stateless web/API instances, PostgreSQL transactional metadata, bounded worker queues, isolated compute runners, temporary quarantine storage and disposable search/cache projections. Stockage and owner repositories hold durable artifacts. Separate browser/public endpoints from operator/worker interfaces. Use a reverse proxy with TLS, approved OIDC profile and explicit CSRF/cookie policies. Workload identity distinct from user; secret manager, least privilege and rotation. Restricted deployments can read explicitly permitted local pinned material and perform admitted local operations; no privileged remote effect without owner policy. Record disconnected status and reconcile before resuming remote effects. High-risk instrument actions remain with local owner interlocks and authorization.
+
+Source du dépôt : `docs/operations/QUALIFIED_RUNTIME.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

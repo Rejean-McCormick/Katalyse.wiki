@@ -1,5 +1,7 @@
 # Recursive knowledge transformation and return loop
 
+> **December 7, 2026 update:** Katalyse 0.3.0 preserves the 0.2 executable baseline and adds the stable-core recursive return architecture; the target return chain must not be read as a deployed integration. See [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates). Dated evidence below retains its original scope.
+
 **User-decided architecture — 2026-11-30.** Supersedes any previous recommendation to refactor, extract or replace Keen Konnect. The stable core is consumed, never reconstructed. Katalyse is an appendix, not a second coordination core. Greenfield applies to Katalyse alone.
 
 ## System target

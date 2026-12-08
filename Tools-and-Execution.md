@@ -1,5 +1,7 @@
 # Tools and execution
 
+> **December 7, 2026 update:** Katalyse 0.3.0 preserves the 0.2 executable baseline and adds the stable-core recursive return architecture; the target return chain must not be read as a deployed integration. See [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates). Dated evidence below retains its original scope.
+
 The local workbench registers 27 tool IDs. Twenty-six run locally; one performs explicitly opted-in public bibliographic metadata search. All local sample inputs were tested in the recorded build. Computations are planning and analytical aids, not certified designs or scientific conclusions.
 
 ## Job lifecycle

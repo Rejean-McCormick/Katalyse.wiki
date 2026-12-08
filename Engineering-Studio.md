@@ -18,6 +18,10 @@ Tool samples are available in [Tools and Execution](Tools-and-Execution).
 
 ---
 
+## v0.3.0: how this Studio participates in the return cycle
+
+This Studio retains its v0.2 native objects and tools. The local workbench now lets an authorized operator select evidence from existing jobs, notes, corpora and native objects, prepare an explicit reviewed return candidate, and link a successor intention. It does not dispatch the candidate or replace Keen Konnect, Stockage, Kompendio or an operational authority. A reviewed candidate remains `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false`. The return is not scientific validation. See [Knowledge Return Loop](Knowledge-Return-Loop) and [Implementation Status](Implementation-Status) for the exact local gates and reported tests.
+
 ## Complete target specification (not fully implemented)
 
 ### Purpose and scope
@@ -54,105 +58,77 @@ Requirements matrix with requirement, rationale, priority, method, linked verifi
 
 All routes are workspace-scoped. The repository files `docs/technical-reference/openapi.json` and `docs/technical-reference/domain-catalog.json` govern exact shape. All create/transition requests are authorized server-side, revision-guarded and logged; this document does not define a foreign wire protocol.
 
+**Transition rule for every object below.** Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
+
 ### `EngineeringDesign`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/designs`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `purpose` | `text` | required |
-
 | `design_ref` | `ref` | required |
-
 | `requirement_baseline` | `refs` | required |
-
 | `configuration` | `ref` | required |
-
 | `interface_constraints` | `text` | required |
 
 
 
 Allowed transitions: `active → completed`, `active → paused`, `active → withdrawn`, `draft → active`, `draft → withdrawn`, `paused → active`, `paused → withdrawn`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `Requirement`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/requirements`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `design_id` | `uuid` | required |
-
 | `statement` | `text` | required |
-
 | `rationale` | `text` | required |
-
 | `acceptance_criterion` | `text` | required |
-
 | `priority` | `enum(must,should,could)` | required |
-
 | `verification_method` | `text` | required |
 
 
 
 Allowed transitions: `approved → superseded`, `draft → in_review`, `in_review → approved`, `in_review → rejected`, `rejected → draft`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `VerificationCase`
 
 Initial state: `planned`. Collection: `GET/POST /workspaces/{workspace_id}/verification-cases`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `design_id` | `uuid` | required |
-
 | `requirement_refs` | `refs` | required |
-
 | `method` | `text` | required |
-
 | `conditions` | `text` | required |
-
 | `result` | `enum(not_run,pass,fail,inconclusive)` | server/guarded transition |
-
 | `evidence_refs` | `refs` | server/guarded transition |
 
 
 
 Allowed transitions: `planned → running`, `reported → reviewed`, `running → aborted`, `running → reported`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `DesignChange`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/design-changes`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `design_id` | `uuid` | required |
-
 | `from_revision` | `int` | required |
-
 | `proposed_change` | `text` | required |
-
 | `impact_refs` | `refs` | required |
-
 | `reason` | `text` | required |
 
 
 
 Allowed transitions: `approved → applied`, `draft → in_review`, `in_review → approved`, `in_review → rejected`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### Kintsugi assembly and Koali integration
 

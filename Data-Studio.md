@@ -21,6 +21,10 @@ Tool samples are available in [Tools and Execution](Tools-and-Execution).
 
 ---
 
+## v0.3.0: how this Studio participates in the return cycle
+
+This Studio retains its v0.2 native objects and tools. The local workbench now lets an authorized operator select evidence from existing jobs, notes, corpora and native objects, prepare an explicit reviewed return candidate, and link a successor intention. It does not dispatch the candidate or replace Keen Konnect, Stockage, Kompendio or an operational authority. A reviewed candidate remains `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false`. The return is not scientific validation. See [Knowledge Return Loop](Knowledge-Return-Loop) and [Implementation Status](Implementation-Status) for the exact local gates and reported tests.
+
 ## Complete target specification (not fully implemented)
 
 ### Purpose and scope
@@ -57,87 +61,63 @@ Notebook editor opens qualified tool session; show assembly version, input bindi
 
 All routes are workspace-scoped. The repository files `docs/technical-reference/openapi.json` and `docs/technical-reference/domain-catalog.json` govern exact shape. All create/transition requests are authorized server-side, revision-guarded and logged; this document does not define a foreign wire protocol.
 
+**Transition rule for every object below.** Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
+
 ### `AnalysisPlan`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/analysis-plans`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `question_ref` | `ref` | required |
-
 | `input_refs` | `refs` | required |
-
 | `code_ref` | `ref` | required |
-
 | `environment_ref` | `ref` | required |
-
 | `parameters` | `object` | required |
-
 | `metric_definitions` | `texts` | required |
-
 | `reproducibility` | `enum(logical,byte,best_effort,non_deterministic)` | required |
-
 | `seed` | `int` | optional |
 
 
 
 Allowed transitions: `approved → superseded`, `draft → in_review`, `in_review → approved`, `in_review → rejected`, `rejected → draft`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `ExecutionRun`
 
 Initial state: `queued`. Collection: `GET/POST /workspaces/{workspace_id}/runs`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `plan_id` | `uuid` | required |
-
 | `plan_revision` | `int` | required |
-
 | `assembly_ref` | `ref` | required |
-
 | `attempt` | `int` | server/guarded transition |
-
 | `cpu_seconds` | `int` | required |
-
 | `memory_bytes` | `int` | required |
-
 | `output_refs` | `refs` | server/guarded transition |
-
 | `runner_receipt` | `ref` | server/guarded transition |
 
 
 
 Allowed transitions: `admitted → running`, `admitted → uncertain`, `queued → admitted`, `queued → cancelled`, `running → cancelled`, `running → failed`, `running → succeeded`, `running → uncertain`, `uncertain → cancelled`, `uncertain → failed`, `uncertain → succeeded`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `RunComparison`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/run-comparisons`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `run_refs` | `refs` | required |
-
 | `comparison_method` | `text` | required |
-
 | `tolerance` | `text` | required |
-
 | `findings` | `text` | required |
 
 
 
 Allowed transitions: `draft → reported`, `reported → reviewed`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### Kintsugi assembly and Koali integration
 

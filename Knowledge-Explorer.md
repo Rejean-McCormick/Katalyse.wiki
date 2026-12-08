@@ -14,6 +14,10 @@ Tool samples are available in [Tools and Execution](Tools-and-Execution).
 
 ---
 
+## v0.3.0: how this Studio participates in the return cycle
+
+This Studio retains its v0.2 native objects and tools. The local workbench now lets an authorized operator select evidence from existing jobs, notes, corpora and native objects, prepare an explicit reviewed return candidate, and link a successor intention. It does not dispatch the candidate or replace Keen Konnect, Stockage, Kompendio or an operational authority. A reviewed candidate remains `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false`. The return is not scientific validation. See [Knowledge Return Loop](Knowledge-Return-Loop) and [Implementation Status](Implementation-Status) for the exact local gates and reported tests.
+
 ## Complete target specification (not fully implemented)
 
 ### Purpose and scope
@@ -50,99 +54,74 @@ Source selector shows canonical entrypoints, capability matrix, evidence-backed 
 
 All routes are workspace-scoped. The repository files `docs/technical-reference/openapi.json` and `docs/technical-reference/domain-catalog.json` govern exact shape. All create/transition requests are authorized server-side, revision-guarded and logged; this document does not define a foreign wire protocol.
 
+**Transition rule for every object below.** Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
+
 ### `CorpusBinding`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/corpus-bindings`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `source_platform_ref` | `ref` | required |
-
 | `source_revision` | `text` | required |
-
 | `license_evidence_ref` | `ref` | required |
-
 | `retrieval_recipe` | `text` | required |
-
 | `rights_profile` | `ref` | required |
 
 
 
 Allowed transitions: `admitted → retired`, `admitted → suspended`, `draft → in_review`, `in_review → admitted`, `in_review → rejected`, `suspended → admitted`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `SearchSession`
 
 Initial state: `planned`. Collection: `GET/POST /workspaces/{workspace_id}/search-sessions`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `query` | `text` | required |
-
 | `binding_refs` | `refs` | required |
-
 | `max_results` | `int` | required |
-
 | `purpose` | `text` | required |
 
 
 
 Allowed transitions: `planned → cancelled`, `planned → running`, `running → complete`, `running → failed`, `running → partial`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `ContextBundle`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/context-bundles`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `search_id` | `uuid` | required |
-
 | `selected_refs` | `refs` | required |
-
 | `rights_refs` | `refs` | required |
-
 | `coverage` | `text` | server/guarded transition |
-
 | `omissions` | `texts` | required |
 
 
 
 Allowed transitions: `draft → reviewed`, `reviewed → draft`, `reviewed → sealed`, `sealed → withdrawn`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `CitationCheck`
 
 Initial state: `recorded`. Collection: `GET/POST /workspaces/{workspace_id}/citation-checks`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `bundle_id` | `uuid` | required |
-
 | `claim` | `text` | required |
-
 | `source_ref` | `ref` | required |
-
 | `finding` | `enum(supported,contradicted,unverifiable)` | required |
-
 | `reason` | `text` | required |
 
 
 
 Allowed transitions: `recorded → reviewed`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### Kintsugi assembly and Koali integration
 
@@ -179,3 +158,5 @@ Given: Two KQ entities share a label and one external Q candidate.
 Expected: No merge or exactMatch; reviewer sees distinct namespaces and evidence.
 
 Source: `docs/studios/explorer.md`.
+
+For knowledge return, preserve missingness, rights, uncertainty and provenance; scope denial, stale evidence and disclosure review are local return-cycle gates, not independent qualification of the federated corpus pipeline. See [Knowledge Return Loop](Knowledge-Return-Loop).

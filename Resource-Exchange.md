@@ -15,6 +15,10 @@ Tool samples are available in [Tools and Execution](Tools-and-Execution).
 
 ---
 
+## v0.3.0: how this Studio participates in the return cycle
+
+This Studio retains its v0.2 native objects and tools. The local workbench now lets an authorized operator select evidence from existing jobs, notes, corpora and native objects, prepare an explicit reviewed return candidate, and link a successor intention. It does not dispatch the candidate or replace Keen Konnect, Stockage, Kompendio or an operational authority. A reviewed candidate remains `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false`. The return is not scientific validation. See [Knowledge Return Loop](Knowledge-Return-Loop) and [Implementation Status](Implementation-Status) for the exact local gates and reported tests.
+
 ## Complete target specification (not fully implemented)
 
 ### Purpose and scope
@@ -51,147 +55,103 @@ Offer directory shows custodian, capability, access modes, restrictions, last ve
 
 All routes are workspace-scoped. The repository files `docs/technical-reference/openapi.json` and `docs/technical-reference/domain-catalog.json` govern exact shape. All create/transition requests are authorized server-side, revision-guarded and logged; this document does not define a foreign wire protocol.
 
+**Transition rule for every object below.** Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
+
 ### `ResourceOffer`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/resource-offers`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `custodian_ref` | `ref` | required |
-
 | `resource_type` | `text` | required |
-
 | `capability` | `text` | required |
-
 | `location` | `text` | required |
-
 | `access_conditions` | `text` | required |
-
 | `owner_schedule_ref` | `ref` | required |
 
 
 
 Allowed transitions: `draft → published`, `published → retired`, `published → suspended`, `suspended → published`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `AccessRequest`
 
 Initial state: `requested`. Collection: `GET/POST /workspaces/{workspace_id}/access-requests`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `offer_ref` | `ref` | required |
-
 | `purpose` | `text` | required |
-
 | `requested_start` | `date` | required |
-
 | `requested_end` | `date` | required |
-
 | `constraints` | `text` | required |
-
 | `decision_ref` | `ref` | server/guarded transition |
-
 | `reservation_ref` | `ref` | server/guarded transition |
 
 
 
 Allowed transitions: `active → ended`, `approved → reserved`, `assessed → approved`, `assessed → denied`, `requested → assessed`, `reserved → active`, `reserved → cancelled`, `reserved → expired`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `CooperationAgreementRef`
 
 Initial state: `proposed`. Collection: `GET/POST /workspaces/{workspace_id}/agreement-refs`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `party_refs` | `refs` | required |
-
 | `signed_agreement_ref` | `ref` | required |
-
 | `terms_version` | `text` | required |
-
 | `valid_from` | `date` | required |
-
 | `valid_until` | `date` | required |
-
 | `authorized_scopes` | `texts` | required |
 
 
 
 Allowed transitions: `proposed → verified`, `verified → expired`, `verified → revoked`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `CapabilityObservation`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/capability-observations`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `subject_ref` | `ref` | required |
-
 | `function` | `text` | required |
-
 | `dimension` | `enum(operate,diagnose,maintain,interpret,validate,adapt,govern,transmit,remember,reconfigure)` | required |
-
 | `context` | `text` | required |
-
 | `finding` | `text` | required |
-
 | `evidence_refs` | `refs` | required |
-
 | `assessor_ref` | `ref` | required |
-
 | `observed_at` | `date` | required |
-
 | `uncertainty` | `text` | required |
 
 
 
 Allowed transitions: `draft → recorded`, `recorded → reviewed`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### `DependencyObservation`
 
 Initial state: `draft`. Collection: `GET/POST /workspaces/{workspace_id}/dependency-observations`; detail and transition endpoints use the immutable local UUID.
 
 | Field | Type | Create rule |
-
 |---|---|---|
-
 | `subject_ref` | `ref` | required |
-
 | `function` | `text` | required |
-
 | `dependency_type` | `text` | required |
-
 | `provider_ref` | `ref` | required |
-
 | `alternatives` | `text` | required |
-
 | `switching_cost` | `text` | required |
-
 | `evidence_refs` | `refs` | required |
-
 | `observed_at` | `date` | required |
 
 
 
 Allowed transitions: `draft → recorded`, `recorded → reviewed`.
 
-Each transition requires exact prior revision and state; sensitive transitions additionally require an owner decision, receipt or verified evidence as specified above. Local changes are proposals, not evidence of external success.
 
 ### Kintsugi assembly and Koali integration
 

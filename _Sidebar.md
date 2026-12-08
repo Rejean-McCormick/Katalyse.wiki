@@ -36,3 +36,9 @@
 - [Developer Guide](Developer-Guide)
 
 * [Knowledge Return Loop](Knowledge-Return-Loop)
+
+**December 2026 updates**
+
+- [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)
