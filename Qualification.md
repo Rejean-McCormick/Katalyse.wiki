@@ -1,5 +1,19 @@
 # Qualification and evidence
 
+> **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration).
+
+## Recorded December 11–15 development qualification
+
+| Native KoaDiag validation | Result | Scope |
+|---|---|---|
+| `native-katalyse-tests` | PASS | Owner-native suite, recorded Dec 15 |
+| `native-katalyse-fakeplant-return` | PASS | Operator-mediated FakePlant return, recorded Dec 15 |
+| `native-katalyse-ik-dev-readback` | PASS | Dec 15 intermediate historical readback; 3 exchanges, 6 receipts, 2 owner stores, no duplicates |
+| `native-konnaxion-fakeplant-ekoh-readback` | PASS | 6 searches, 2 teams, 5 Orgo links, historical Katalyse proposal |
+| `native-konnaxion-fakeplant-industrial-readback` | PASS | 7 searches, 4 members, 4 Orgo links; no Katalyse run |
+
+The dated owner report EkoH-Cloture-Fix01-20261215-114304-dadee463 records exit code 0 for the corrected historical IK readback. Historical contract validation no longer requires a live temporary lane; owner stores and bindings remain verified, and MAC evidence is historical only. Earlier reports capture signature tamper, expiry, replay and reviewer denial. Neither production admission nor independent scientific validation has been asserted. No tests were rerun for this wiki update.
+
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
 ## Recorded v0.3.0 local validation

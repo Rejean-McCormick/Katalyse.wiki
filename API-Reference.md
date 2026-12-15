@@ -63,3 +63,7 @@ All paths below are relative to `/api/workbench/v1/workspaces/{wid}/cycles`. The
 | GET | `/{id}/history` | Read cycle history |
 
 Draft input contains 1–30 evidence references. Review decision is `approve` or `request_changes`, with a `sha256:` projection digest and comment. Preparation contains bounded Konstruct/Stockage/Kompendio candidate sets and explicit disclosure review. Acknowledgment is not owner admission. The route count above is derived from `backend/katalyse/loop_api.py`; no external owner transport or production deployment is inferred. The earlier 190 published operations refer to the v0.2 baseline, not an asserted current live count.
+
+## Scoped development owner adapter (December 2026)
+
+The standalone API inventory and counts above refer to the original local baseline. The additional signed FakePlant adapter uses pinned IK draft profiles for intake, return and feedback. The Konnaxion owner exposes the project workspace flow and scoped project/resource context, alongside the native Katalyse APIs. These are not general public endpoints or production authentication. Inspect running owner OpenAPI/route declarations and pinned contracts rather than infer a new total route count. See [FakePlant Development Integration](FakePlant-Development-Integration).

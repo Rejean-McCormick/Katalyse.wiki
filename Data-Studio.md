@@ -23,7 +23,7 @@ Tool samples are available in [Tools and Execution](Tools-and-Execution).
 
 ## v0.3.0: how this Studio participates in the return cycle
 
-This Studio retains its v0.2 native objects and tools. The local workbench now lets an authorized operator select evidence from existing jobs, notes, corpora and native objects, prepare an explicit reviewed return candidate, and link a successor intention. It does not dispatch the candidate or replace Keen Konnect, Stockage, Kompendio or an operational authority. A reviewed candidate remains `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false`. The return is not scientific validation. See [Knowledge Return Loop](Knowledge-Return-Loop) and [Implementation Status](Implementation-Status) for the exact local gates and reported tests.
+This Studio retains its v0.2 native objects and tools. The local workbench now lets an authorized operator select evidence from existing jobs, notes, corpora and native objects, prepare an explicit reviewed return candidate, and link a successor intention. The standalone Studio does not dispatch the candidate directly; the separate [FakePlant development adapter](FakePlant-Development-Integration) qualifies a project-level signed return, not a Studio-specific external admission. The Studio does not replace Keen Konnect, Stockage, Kompendio or an operational authority. A reviewed candidate remains `not_dispatched`, `owner_acceptance=false`, `canonical_artifact=false`. The return is not scientific validation. See [Knowledge Return Loop](Knowledge-Return-Loop) and [Implementation Status](Implementation-Status) for the exact local gates and reported tests.
 
 ## Complete target specification (not fully implemented)
 

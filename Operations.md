@@ -50,3 +50,7 @@ Run an independent worker with `python -m katalyse.worker` (or `--once` for at m
 Qualified hosted/on-prem profiles require workload identity, secrets management, owner admission, resource quotas, hard isolation where applicable, observability, release gates, backup/restore and recovery evidence. Preserve canonical artifact custody separately from transient scratch and disposable projections. A capsule or package must not bypass release authorization. No production backup/recovery drill is claimed in v0.2.0.
 
 Canonical sources: `docs/17_OPERATIONS.md`, `docs/operations/QUALIFIED_RUNTIME.md`. See [Qualification](Qualification).
+
+## Development diagnostic readback (December 15)
+
+Run the registered owner-native KoaDiag steps from the applicable local development configuration with services available: `native-katalyse-tests`, `native-katalyse-fakeplant-return`, `native-katalyse-ik-dev-readback`. The final historical readback uses `scripts/qualify-fakeplant-ik.py` and persisted project-4 evidence, pinned IK contracts and current owner-resource GETs. It needs the previously authorized local owner session, but no active transport lane or fresh signing keys. It does not send new proposals, mutate tasks or restore access. An expired session, changed project, missing evidence or denied resource is a failed/unavailable check, not a reason to bypass authorization. Keep credentials, raw packets and local workbench databases outside the wiki. See [Qualification](Qualification).

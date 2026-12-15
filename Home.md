@@ -1,6 +1,6 @@
 # Katalyse
 
-> **December 7, 2026 snapshot update.** Katalyse 0.3.0 preserves the 0.2 executable baseline and adds the stable-core recursive return architecture; the target return chain must not be read as a deployed integration.
+> **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration). The v0.3.0 local baseline is retained.
 
 - [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates)
 
@@ -22,6 +22,8 @@ Keen Konnect remains the foundational layer for project administration, teams, a
 - [Kintsugi and Corpora](Kintsugi-and-Corpora) — actual assemblies and admission rules.
 - [Koali Integrations](Koali-Integrations) — upstream contracts and outstanding adoption.
 - [Qualification](Qualification) — recorded test evidence and limitations.
+- [FakePlant Development Integration](FakePlant-Development-Integration) — qualified project intake, reviewed return and feedback.
+- [Facet Interface](Facet-Interface) — default client design adoption and limits.
 
 ## Release and specification
 
@@ -29,7 +31,8 @@ Keen Konnect remains the foundational layer for project administration, teams, a
 |---|---|
 | Implementation | v0.3.0, local workbench + recursive return loop; v0.2.0 baseline retained |
 | Canonical target specification | v2.0, completed-system target |
-| Production readiness | Not qualified |
+| Development owner exchange | FakePlant p4/p7 signed draft exchange and historical readback: PASS |
+| Production readiness | Not admitted |
 | Native entities | 34 schema-driven aggregates |
 | Published API | 190 operations at the v0.2 baseline; v0.3 adds 8 local cycle routes (see API reference for scope) |
 | Tools | 27 registered (26 local, 1 opt-in public metadata tool) |

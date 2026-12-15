@@ -14,3 +14,5 @@ Eight integrated workspaces share one project context, native domain model, evid
 | [Resource Exchange](Resource-Exchange) | Interval subtraction, qualitative before/after comparison across ten capability dimensions |
 
 Each page separates the current implementation from the complete target behavior. See [Implementation Status](Implementation-Status).
+
+The local eight-Studio workbench remains unchanged in scope. The signed FakePlant owner-return path is a shared project-level adapter, not eight separately qualified external integrations. See [FakePlant Development Integration](FakePlant-Development-Integration) and [Facet Interface](Facet-Interface).

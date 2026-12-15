@@ -40,5 +40,7 @@
 **December 2026 updates**
 
 - [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates)
+- [FakePlant Development Integration](FakePlant-Development-Integration)
+- [Facet Interface](Facet-Interface)
 
 - [Contract shapes in the snapshot](Snapshot-Contract-Reference)

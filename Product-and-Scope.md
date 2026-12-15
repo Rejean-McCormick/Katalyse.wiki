@@ -1,5 +1,7 @@
 # Product and scope
 
+> **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration).
+
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
 Katalyse connects coordinated human activity to scientific and technical production. Researchers, engineers, laboratory operators, fabricators, analysts and reviewers work in a common project context without needing to replace their specialized tools.

@@ -14,7 +14,7 @@ A workspace binds a verified project and scope in the target. Project administra
 
 Stockage capture requires an owner-confirmed receipt; a local working pack does not count as admission. Kompendio's Trusted state is evidence-based and contestable; it does not confer truth on a scientific claim. Katalyse must not mirror proprietary catalogs or turn a retrieved paper into a new platform record.
 
-The current demo uses synthetic context and does not resolve real projects, membership, reference stacks or captures. The target consumer ports require owner adoption.
+The standalone demo still uses synthetic context. The separate FakePlant development adapter resolves authorized project context from the local Konnaxion owner (p4/p7), reads the three canonical Orgo tasks in p7 and returns a reviewed, traceable resource proposal. This does not establish production identity, canonical capture or all reference-stack ports. See [FakePlant Development Integration](FakePlant-Development-Integration).
 
 Canonical source: `docs/foundations/KEEN_KONNECT.md`. See [Artifacts and Reproducibility](Artifacts-and-Reproducibility) and [Koali Integrations](Koali-Integrations).
 

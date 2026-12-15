@@ -4,6 +4,10 @@
 
 The v0.2.0 build is a local demo. It supports explicit configured bearer tokens, synthetic scopes, local revision and state guards, and fail-closed external owner effects. It does not implement production authentication or institutional policy enforcement. The worker uses bounded fixed functions in a separate process, not a secure arbitrary-code sandbox. Never expose the demo publicly or entrust it with confidential information or hazardous equipment.
 
+## Development IK and project-flow boundary (December 15)
+
+The FakePlant draft transport uses temporary peer keys, exact pinned profiles, a single selected project/World/release lane, owner context, signature verification, expiry and idempotency. Negative tests rejected altered signatures, expired lanes, author self-review and unauthorized project access. The browser pilot uses distinct explicit demo roles, not independent real identity. Minimal disclosure excludes personal dossiers and Orgo credentials. Historical readback verifies persisted envelopes and receipts without recreating expired transport keys; it cannot reauthenticate destroyed MAC evidence. Production identity, policy and workload isolation remain open. See [FakePlant Development Integration](FakePlant-Development-Integration).
+
 ## Target
 
 Konfid and kOA retain the authorization and policy decision boundaries. Identity, scope, context, authorization, approval, execution and audit remain distinct. World membership alone is not project authorization. Search, projections, previews and export are subject to current permissions. Revocation invalidates derived access. Institutions retain custody and governance authority.

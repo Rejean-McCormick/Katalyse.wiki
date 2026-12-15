@@ -45,3 +45,7 @@ Restart the server and open http://127.0.0.1:8000/workbench/ after a successful 
 ## Next steps
 
 Read [Tools and Execution](Tools-and-Execution), [API Reference](API-Reference) and [Security and Governance](Security-and-Governance). For Docker, configuration and recovery see [Operations](Operations).
+
+## Owner-connected development demonstration
+
+For the qualified FakePlant project path, start the authorized local Konnaxion services and use the project-7 workspace owner flow rather than a generic demo token as remote authorization. See [FakePlant Development Integration](FakePlant-Development-Integration) for the explicit review/return/feedback sequence. The default no-build UI has a Facet source adoption; see [Facet Interface](Facet-Interface). The optional React client and complete multilingual support remain outside this qualification.

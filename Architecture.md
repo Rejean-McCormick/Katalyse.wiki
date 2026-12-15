@@ -1,5 +1,9 @@
 # Architecture
 
+> **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration).
+
+The executed development path is Konnaxion owner context → Katalyse scoped workspace/cycle/job → reviewed projection → project resource proposal → explicit owner feedback. Orgo supplies canonical task references for the video pilot; IK binds messages/receipts and C0 records draft contracts. The diagram below still represents the full target, including not-yet-admitted custody, reference and governance owners.
+
 ## Workbench and owner-preserving return
 
 Keen Konnect remains the stable project core. Katalyse local workspaces, assemblies, studio jobs and return candidates are not a second Project authority. An owner reference and verified access are required; a deep-link parameter alone is not membership. A scope switch must clear stale permissions, subscriptions and selected work.

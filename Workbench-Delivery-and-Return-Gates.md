@@ -1,5 +1,9 @@
 # Workbench Delivery and Return Gates
 
+> **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration).
+
+The December 13–15 pilot demonstrates signed intake, reviewed return proposal and explicit changes-requested feedback in the owner project workspace. Standalone cycle, transport receipt, project decision and canonical publication remain different states. See the detailed [FakePlant Development Integration](FakePlant-Development-Integration).
+
 **December 7, 2026 snapshot review.** Katalyse 0.3.0 preserves the 0.2 executable baseline and adds the stable-core recursive return architecture; the target return chain must not be read as a deployed integration.
 
 ## Executable local workbench

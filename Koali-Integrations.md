@@ -6,7 +6,7 @@ Six Interaction Kernel schema IDs shared by the supplied DaaT and Katalyse copie
 
 > **v0.3.0 architecture update:** Keen Konnect is the stable canonical core. Katalyse consumes project context, performs iterative specialized work, and prepares structured, traceable return candidates for Konstruct, Stockage and Kompendio. No structural refactoring. See [Knowledge Return Loop](Knowledge-Return-Loop). Older v0.2 implementation details remain historical baseline.
 
-No external Koali owner is connected in v0.2.0. Fourteen exact versioned Interaction Kernel profiles and schemas are pinned for inspection, not adopted by Katalyse. No external success receipt is simulated.
+The historical v0.2.0 baseline connected no external owner. Fourteen pinned profiles supported inspection only. The December development extension now exercises the three signed Katalyse IK draft profiles with Konnaxion: intake, return, feedback. Orgo references are read through the project-owner flow. KoaDiag collected actual owner persistence evidence; no active IK/C0 index changes or production owner adoption are claimed. See [FakePlant Development Integration](FakePlant-Development-Integration).
 
 | Owner | Target consumer responsibility |
 |---|---|
@@ -22,6 +22,16 @@ No external Koali owner is connected in v0.2.0. Fourteen exact versioned Interac
 | KonnectED / Ékole / UCKK | Approved learning and capability transmission |
 | Koali Spaces / Capsule Manager | Composition and admitted deployment |
 | kOADiag / KonnaxionDiag | Qualification and assurance evidence |
+
+## Qualified and outstanding boundaries
+
+| Boundary | December 15 status |
+|---|---|
+| Konnaxion/Keen Konnect p4/p7 | Development intake, return and feedback PASS |
+| Orgo | Three verified task readbacks in video pilot; distinct task ownership |
+| IK / C0 | Three exact draft profiles; signed exchange and readback qualified; active index unchanged |
+| KoaDiag | Native tests, return, and historical IK readback PASS |
+| Stockage canonical custody / Kompendio publication / governance and other target owners | No general owner admission demonstrated |
 
 ## Adoption gates
 
