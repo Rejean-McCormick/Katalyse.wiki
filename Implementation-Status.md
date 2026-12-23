@@ -1,5 +1,9 @@
 # Implementation status — v0.3.0 (v0.2 baseline retained)
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Project 7 records three read Orgo tasks, a returned projection and changes_requested; resource 35 came from an explicit demo role, not owner acceptance. Project 9 had no Katalyse analysis. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration).
 
 > **December 7, 2026 update:** Katalyse 0.3.0 preserves the 0.2 executable baseline and adds the stable-core recursive return architecture; the target return chain must not be read as a deployed integration. See [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates). Dated evidence below retains its original scope.

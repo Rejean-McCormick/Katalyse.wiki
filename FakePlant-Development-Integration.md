@@ -1,5 +1,9 @@
 # FakePlant development integration — qualified December 15, 2026
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Project 4 records signed IK exchange/feedback, refusal of tampered or expired envelopes, qualified replay and an unchanged active index. Historical readback is bounded to the exact project and pinned validator. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **Status: PASS in local development; production admission remains open.**
 > This page supersedes statements that no external owner has been connected, only for the explicitly qualified FakePlant path. Katalyse remains v0.3.0 with the v0.2 executable baseline. No new production release or change to the v2.0 target specification is inferred.
 

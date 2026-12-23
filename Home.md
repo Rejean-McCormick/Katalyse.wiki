@@ -1,5 +1,11 @@
 # Katalyse
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The 15 December FakePlant exchange is a development qualification; the recent React navigation change does not broaden it.
+>
+> **Version/scope: ** 0.3.0 (bounded local development candidate). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration). The v0.3.0 local baseline is retained.
 
 - [Workbench Delivery and Return Gates](Workbench-Delivery-and-Return-Gates)

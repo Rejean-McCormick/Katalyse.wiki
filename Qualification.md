@@ -1,5 +1,9 @@
 # Qualification and evidence
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Katalyse materializes a workspace/cycle/job and a digested projection; owner review, return, decision and canonical admission are distinct. No self-approval or implicit publication. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 15, 2026 development qualification:** The local FakePlant Konnaxion–Katalyse signed draft exchange and owner readback are now qualified. This is a bounded development connection, not production owner admission. See [FakePlant Development Integration](FakePlant-Development-Integration).
 
 ## Recorded December 11–15 development qualification
